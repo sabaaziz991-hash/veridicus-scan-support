@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veridicus Scan Support</title>
+  <meta name="description" content="Support page for Veridicus Scan on iOS.">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">Veridicus Scan</p>
+      <h1>Support</h1>
+      <p class="lead">
+        Help with scanning files and URLs, report export, and troubleshooting.
+      </p>
+      <p class="actions">
+        <a class="button" id="issues-link" href="https://github.com/" rel="noopener noreferrer">Contact Support (GitHub Issues)</a>
+        <a class="button secondary" href="./privacy.html">Privacy Policy</a>
+      </p>
+      <p class="hint">If the support button opens the wrong repository, update the link in this page after connecting your GitHub remote.</p>
+    </header>
+
+    <section>
+      <h2>Quick Answers</h2>
+      <dl class="faq">
+        <dt>Does Veridicus Scan upload scanned content to a backend?</dt>
+        <dd>No. Scanning and report generation run on-device.</dd>
+
+        <dt>Why does URL scanning require internet access?</dt>
+        <dd>The app fetches only the HTTPS URL you provide, directly from your device, to analyze its contents.</dd>
+
+        <dt>Where are recents and reports stored?</dt>
+        <dd>Locally on your device, under app storage.</dd>
+
+        <dt>How do I share a report safely?</dt>
+        <dd>Use export from the Share screen. Evidence snippets are redacted by default unless you opt in.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>URL scan fails: verify the link is valid <code>https://</code> and reachable from your network.</li>
+        <li>File import fails: ensure the file is not empty and is a supported format.</li>
+        <li>No report opened from Recents: older entries may require re-scan if only summary metadata is available.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>App Details</h2>
+      <ul>
+        <li>App name: Veridicus Scan</li>
+        <li>Bundle ID: <code>com.azizsaba.veridicusscan</code></li>
+        <li>Platform: iOS</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Last updated: 2026-02-26</p>
+  </footer>
+
+  <script>
+    (function () {
+      var host = window.location.hostname;
+      var path = window.location.pathname.replace(/^\/+/, "");
+      var repo = path.split("/")[0];
+      var isRepoPages = host.endsWith(".github.io") && repo.length > 0;
+      if (isRepoPages) {
+        var owner = host.replace(".github.io", "");
+        var href = "https://github.com/" + owner + "/" + repo + "/issues/new/choose";
+        var el = document.getElementById("issues-link");
+        if (el) el.href = href;
+      }
+    })();
+  </script>
+</body>
+</html>
