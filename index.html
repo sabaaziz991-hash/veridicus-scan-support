@@ -16,10 +16,10 @@
         Help with scanning files and URLs, report export, and troubleshooting.
       </p>
       <p class="actions">
-        <a class="button" id="issues-link" href="https://github.com/" rel="noopener noreferrer">Contact Support (GitHub Issues)</a>
+        <a class="button" href="https://github.com/sabaaziz991-hash/veridicus-scan-support/issues/new/choose" rel="noopener noreferrer">Contact Support (GitHub Issues)</a>
         <a class="button secondary" href="./privacy.html">Privacy Policy</a>
       </p>
-      <p class="hint">If the support button opens the wrong repository, update the link in this page after connecting your GitHub remote.</p>
+      <p class="hint">Open a GitHub issue with your device model, iOS version, and reproduction steps so support can investigate.</p>
     </header>
 
     <section>
@@ -43,9 +43,21 @@
       <h2>Troubleshooting</h2>
       <ul>
         <li>URL scan fails: verify the link is valid <code>https://</code> and reachable from your network.</li>
+        <li>If a URL redirects, try <strong>Lenient</strong> mode in the app before scanning again.</li>
         <li>File import fails: ensure the file is not empty and is a supported format.</li>
         <li>No report opened from Recents: older entries may require re-scan if only summary metadata is available.</li>
       </ul>
+    </section>
+
+    <section>
+      <h2>Need Help?</h2>
+      <p>
+        Request support at
+        <a href="https://github.com/sabaaziz991-hash/veridicus-scan-support/issues/new/choose" rel="noopener noreferrer">
+          github.com/sabaaziz991-hash/veridicus-scan-support/issues/new/choose
+        </a>.
+      </p>
+      <p>Include app version, device model, iOS version, and screenshots of the issue.</p>
     </section>
 
     <section>
@@ -59,22 +71,7 @@
   </main>
 
   <footer class="footer">
-    <p>Last updated: 2026-02-26</p>
+    <p>Last updated: 2026-03-02</p>
   </footer>
-
-  <script>
-    (function () {
-      var host = window.location.hostname;
-      var path = window.location.pathname.replace(/^\/+/, "");
-      var repo = path.split("/")[0];
-      var isRepoPages = host.endsWith(".github.io") && repo.length > 0;
-      if (isRepoPages) {
-        var owner = host.replace(".github.io", "");
-        var href = "https://github.com/" + owner + "/" + repo + "/issues/new/choose";
-        var el = document.getElementById("issues-link");
-        if (el) el.href = href;
-      }
-    })();
-  </script>
 </body>
 </html>
