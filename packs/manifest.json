@@ -2,6 +2,12 @@
   "schema_version": 1,
   "packs": [
     {
+      "pack_id": "core.message_scams",
+      "version": "1.2.1",
+      "url": "https://sabaaziz991-hash.github.io/veridicus-scan-support/packs/core.message_scams/pack.json",
+      "sha256": "15556f2ad18bb2e5d3937e6a082f0e05b216d7c611e2239e51abf083b370a4ed"
+    },
+    {
       "pack_id": "core.prompt_injection",
       "version": "1.6.0",
       "url": "https://sabaaziz991-hash.github.io/veridicus-scan-support/packs/core.prompt_injection/pack.json",
