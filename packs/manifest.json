@@ -9,9 +9,9 @@
     },
     {
       "pack_id": "core.prompt_injection",
-      "version": "1.6.0",
+      "version": "1.8.1",
       "url": "https://sabaaziz991-hash.github.io/veridicus-scan-support/packs/core.prompt_injection/pack.json",
-      "sha256": "6701aa51ae08eb0dfd2bfb9b20c404640ad543438fffd1f726083a94dcbbee91"
+      "sha256": "48c8d571e8e2864547da3cdabe549f66ba197c7dfea5c03096eb359cfb3b5335"
     }
   ]
 }
