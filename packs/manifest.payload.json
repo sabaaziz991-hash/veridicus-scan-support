@@ -1,0 +1,24 @@
+{
+  "expires_at": "2026-12-28T08:47:50Z",
+  "issued_at": "2026-12-14T08:47:50Z",
+  "manifest_version": 2,
+  "packs": [
+    {
+      "built_at": "2026-10-23T09:31:11Z",
+      "pack_id": "core.message_scams",
+      "sha256": "15556f2ad18bb2e5d3937e6a082f0e05b216d7c611e2239e51abf083b370a4ed",
+      "size": 847497,
+      "url": "https://sabaaziz991-hash.github.io/veridicus-scan-support/packs/core.message_scams/pack.json",
+      "version": "1.2.1"
+    },
+    {
+      "built_at": "2026-10-22T12:40:30Z",
+      "pack_id": "core.prompt_injection",
+      "sha256": "48c8d571e8e2864547da3cdabe549f66ba197c7dfea5c03096eb359cfb3b5335",
+      "size": 171887,
+      "url": "https://sabaaziz991-hash.github.io/veridicus-scan-support/packs/core.prompt_injection/pack.json",
+      "version": "1.8.1"
+    }
+  ],
+  "schema_version": 2
+}
