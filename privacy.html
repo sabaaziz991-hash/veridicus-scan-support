@@ -49,8 +49,28 @@
     </section>
 
     <section id="rule-updates">
-      <h2>Rule Updates</h2>
-      <p>When you tap Check for updates in Settings, the app downloads signed rule files from GitHub Pages (github.io). Nothing about you or your scans is sent. GitHub sees your IP address, as with any web request. The app checks each file's signature before using it.</p>
+      <h2>Updates and Lists</h2>
+      <p>On iOS 26 or later, rule updates and caller ID lists come from Apple as part of the app (Apple's App Store servers download them in the background). On earlier iOS versions, the app downloads signed rule files from GitHub Pages (github.io) when you tap Check for updates. Nothing about you, your calls or your scans is sent. Apple or GitHub sees your IP address, as with any download. The app checks each file before using it.</p>
+    </section>
+
+    <section id="calls-texts">
+      <h2>Calls &amp; Texts</h2>
+      <p>Check a number runs on your device, which keeps the last 10 numbers you checked for 7 days (Clear removes them). Numbers you label or block are kept on your iPhone and given to iOS for the call screen; they are not sent anywhere. The app never sees your calls, call history or contacts: iOS shows the labels itself.</p>
+    </section>
+
+    <section id="voicemails">
+      <h2>Voicemails and Call Recordings</h2>
+      <p>A voicemail or call recording you share is turned into text on your device, checked, and then deleted. One you share but never open Veridicus to check is deleted after 7 days. Veridicus doesn't record calls. The first time a language is used, Apple's speech model for it downloads; your recording never leaves your device.</p>
+    </section>
+
+    <section id="caller-id-lists">
+      <h2>Caller ID Lists</h2>
+      <p>Business names come from public business listings (Overture Maps Foundation, with data from Foursquare OS Places). One-person businesses are left out, and outside the US so are mobile numbers (US numbers don't show whether they are mobile). US numbers marked "Reported unwanted calls" or "Reported imposter calls" come from US government complaint data (FCC and FTC). The lists are downloaded whole; the app never looks up a number online.</p>
+    </section>
+
+    <section id="business-removal">
+      <h2>Removing a Business Number</h2>
+      <p>A business can ask to be left out of the caller ID lists at <a href="https://remove.veridicuscan.app">remove.veridicuscan.app</a>. The form runs on Cloudflare. We keep only the number, its country, an optional note and the date, and email ourselves a copy to review it. We don't keep your name or email. To stop floods, we keep a one-way code made from your network address for up to two days. A declined request's note is deleted at once. Every decided request is deleted after 360 days. Email copies stay in our mailbox until we delete them.</p>
     </section>
 
     <section id="chat-apps">
@@ -92,7 +112,7 @@
   </main>
 
   <footer class="footer">
-    <p>Last updated: 2026-12-07</p>
+    <p>Last updated: 2026-12-16</p>
   </footer>
 </body>
 </html>
